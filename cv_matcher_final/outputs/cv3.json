@@ -1,0 +1,14 @@
+{
+  "match_score": 30,
+  "summary": "CV 3 neatbilst Python prasībām, bet ir pieredze ar Docker līdzīgām tehnoloģijām.",
+  "strengths": [
+    "Kubernetes",
+    "MySQL"
+  ],
+  "missing_requirements": [
+    "Python",
+    "PostgreSQL",
+    "Docker"
+  ],
+  "verdict": "not a match"
+}

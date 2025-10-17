@@ -1,0 +1,4 @@
+Software Engineer (Backend)
+We are looking for a Software Engineer with strong experience in Python, REST APIs, databases (PostgreSQL), Docker, and cloud deployments (AWS). Responsibilities include designing and implementing scalable services, writing tests, and collaboration with teams.
+Required: Python, REST, SQL, PostgreSQL, Docker.
+Nice-to-have: AWS, Kubernetes, CI/CD.

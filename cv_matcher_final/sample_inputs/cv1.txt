@@ -1,0 +1,5 @@
+Alex Ivanov
+- Developed RESTful APIs in Python using Flask and FastAPI.
+- Worked with PostgreSQL databases and Docker.
+- Knowledge of AWS and CI/CD pipelines.
+Skills: Python, PostgreSQL, Docker, AWS, CI/CD.

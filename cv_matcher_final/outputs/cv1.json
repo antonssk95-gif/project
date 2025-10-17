@@ -1,0 +1,15 @@
+{
+  "match_score": 88,
+  "summary": "CV 1 lieliski atbilst darba aprakstam, īpaši prasībās par Python, PostgreSQL un Docker.",
+  "strengths": [
+    "Python",
+    "PostgreSQL",
+    "Docker",
+    "AWS",
+    "CI/CD"
+  ],
+  "missing_requirements": [
+    "Kubernetes"
+  ],
+  "verdict": "strong match"
+}

@@ -1,0 +1,14 @@
+{
+  "match_score": 55,
+  "summary": "CV 2 daļēji atbilst, bet trūkst pieredzes ar PostgreSQL un testēšanu.",
+  "strengths": [
+    "Python",
+    "Docker",
+    "AWS"
+  ],
+  "missing_requirements": [
+    "PostgreSQL",
+    "CI/CD"
+  ],
+  "verdict": "possible match"
+}

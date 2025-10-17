@@ -1,0 +1,4 @@
+Igor Smirnov
+- Backend engineer using Java and Spring Boot.
+- Experience with MySQL and Kubernetes.
+Skills: Java, MySQL, Kubernetes.

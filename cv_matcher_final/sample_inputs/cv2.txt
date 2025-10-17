@@ -1,0 +1,4 @@
+Maria Petrova
+- Full-stack developer using Node.js and some Python.
+- Familiar with Docker and AWS S3.
+Skills: JavaScript, Node.js, Docker, AWS.
